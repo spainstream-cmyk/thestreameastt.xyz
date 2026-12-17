@@ -1,0 +1,8 @@
+name = "thestreameastt-xyz"
+compatibility_date = "2026-12-17"
+main = "worker.js"
+
+[assets]
+directory = "./"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
